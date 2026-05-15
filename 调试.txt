@@ -1,0 +1,19 @@
+调试
+cd D:\files\demo\notebooklm复刻版\frontend
+npm.cmd run build
+npm.cmd run dev
+配置环境变量
+OPENAI_API_KEY=你的key
+OPENAI_BASE_URL=你的base_url
+CHAT_MODEL=你的chat_model
+
+一开始要下载这个
+D:\Anaconda\envs\dailyuse\python.exe -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2', cache_folder='data/models')"
+然后
+OPENAI_API_KEY=你的key
+OPENAI_BASE_URL=你的base_url
+CHAT_MODEL=你的chat_model
+
+LOCAL_EMBEDDING_MODEL=sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+LOCAL_EMBEDDING_CACHE_DIR=data/models
+LOCAL_EMBEDDING_LOCAL_FILES_ONLY=true

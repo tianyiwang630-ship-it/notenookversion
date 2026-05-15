@@ -1,0 +1,326 @@
+:root {
+  color: #1f2520;
+  background: #eef1e8;
+  font-family: "Aptos", "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #1e2a24;
+  color: #f5f2e8;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.brandMark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #d7ff70;
+  color: #1e2a24;
+  font-weight: 800;
+}
+
+.brand small,
+.topbar p,
+.documentRow span,
+.empty {
+  color: #667168;
+}
+
+.brand small {
+  display: block;
+  color: #adbaae;
+  margin-top: 2px;
+}
+
+.newNotebook {
+  display: grid;
+  grid-template-columns: 1fr 38px;
+  gap: 8px;
+}
+
+.newNotebook input,
+.chatInput input {
+  border: 1px solid #c8d0c4;
+  border-radius: 6px;
+  padding: 10px 12px;
+  background: #fbfcf7;
+  color: #1f2520;
+}
+
+.newNotebook button,
+.chatInput button,
+.uploadButton,
+.assetActions button {
+  border: 0;
+  border-radius: 6px;
+  background: #d7ff70;
+  color: #1e2a24;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  font-weight: 700;
+}
+
+.notebookList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.notebookList button {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #dce4d8;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.notebookList button.active,
+.notebookList button:hover {
+  background: #2f4037;
+  border-color: #506157;
+}
+
+.workspace {
+  padding: 24px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.topbar p {
+  margin: 6px 0 0;
+}
+
+.uploadButton {
+  padding: 0 14px;
+  position: relative;
+}
+
+.uploadButton input {
+  inset: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+.disabled,
+button:disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.8fr) minmax(360px, 1.5fr) minmax(300px, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.panel {
+  background: #fbfcf7;
+  border: 1px solid #d7ddd1;
+  border-radius: 8px;
+  min-height: calc(100vh - 126px);
+  padding: 16px;
+  min-width: 0;
+}
+
+.panelTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.documentList,
+.chatLog,
+.quizList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.documentRow,
+.message,
+.quizItem,
+.branch {
+  border: 1px solid #dbe1d6;
+  border-radius: 6px;
+  padding: 11px;
+  background: #ffffff;
+}
+
+.documentRow strong,
+.quizItem strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.chatPanel {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.chatLog {
+  overflow: auto;
+  padding-right: 2px;
+}
+
+.message p {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.message.user {
+  background: #eef6ff;
+  border-color: #c9d8e8;
+}
+
+.message.assistant {
+  background: #ffffff;
+}
+
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.sources span,
+.quizItem span,
+.assetTabs button {
+  border: 1px solid #d8dfd3;
+  border-radius: 999px;
+  padding: 5px 8px;
+  color: #4a554c;
+  background: #f4f7ef;
+  font-size: 12px;
+}
+
+.chatInput {
+  display: grid;
+  grid-template-columns: 1fr 42px;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.assetActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.assetTabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin-bottom: 14px;
+}
+
+.assetTabs button {
+  white-space: nowrap;
+}
+
+.assetTabs button.active {
+  background: #1e2a24;
+  color: #f5f2e8;
+}
+
+.mindmap p {
+  color: #566258;
+  line-height: 1.5;
+}
+
+.branch {
+  margin-top: 8px;
+  margin-left: 12px;
+  border-left: 3px solid #d7ff70;
+}
+
+.quizItem div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+
+.empty {
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 980px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    min-height: auto;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: auto;
+  }
+}
