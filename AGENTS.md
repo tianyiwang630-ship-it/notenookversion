@@ -7,4 +7,4 @@
 3 问答会话的框架，是react？还是chatbot？上下文超出如何处理？
 4 附加功能思维导图，输出什么?quiz做几道题？
 
-
+python的环境是conda的dailyuse
